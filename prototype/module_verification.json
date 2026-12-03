@@ -1,0 +1,13 @@
+{
+  "verified_date": "2026-10-23",
+  "purpose": "Module extraction regression against the saved first pilot run; no hyperparameter or split changes.",
+  "module_imports": "PASS",
+  "dataset_sha256_identical": true,
+  "split_identical": true,
+  "qa_identical": true,
+  "test_metrics_atol": 1e-10,
+  "test_metrics_match": true,
+  "all_pipeline_steps_executed": true,
+  "independent_results_audit": "PASS",
+  "original_result_files_preserved": true
+}

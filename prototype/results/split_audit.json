@@ -1,0 +1,25 @@
+{
+  "sample_counts": {
+    "train": 6701,
+    "test": 2381,
+    "validation": 2016,
+    "buffer": 983
+  },
+  "block_counts": {
+    "train": 73,
+    "validation": 25,
+    "test": 26
+  },
+  "min_cross_split_distance_m": {
+    "train_to_validation_m": 300.0,
+    "train_to_test_m": 300.0,
+    "validation_to_test_m": 300.0
+  },
+  "block_overlap": false,
+  "duplicate_locations": false,
+  "sample_spacing_m": 150,
+  "block_size_m": 2000,
+  "buffer_m": 300,
+  "seed": 42,
+  "scope": "One fixed block holdout within one scene, not cross-validation or temporal validation."
+}

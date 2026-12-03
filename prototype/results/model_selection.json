@@ -1,0 +1,48 @@
+{
+  "selected_model": "RandomForest",
+  "selection_rule": "Lowest validation RMSE among fixed candidates; test not used for selection.",
+  "feature_columns": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22",
+    "NDVI",
+    "NDBI",
+    "NDWI"
+  ],
+  "target": "USGS Landsat C2 L2 surface temperature, Celsius",
+  "trained_on": "train only; no refit on validation",
+  "parameters": {
+    "MeanBaseline": {
+      "constant": null,
+      "quantile": null,
+      "strategy": "mean"
+    },
+    "Ridge": {
+      "scaler": "StandardScaler",
+      "ridge_alpha": 10.0
+    },
+    "RandomForest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 16,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 160,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  }
+}

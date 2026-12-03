@@ -1,0 +1,108 @@
+{
+  "completed_utc": "2026-10-22T15:37:46.189235+00:00",
+  "config": {
+    "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1",
+    "collection": "landsat-c2-l2",
+    "item_id": "LC08_L2SP_155024_20230711_02_T1",
+    "search_period": "2023-06-15T00:00:00Z/2023-08-15T23:59:59Z",
+    "bbox_wgs84": [
+      71.3,
+      51.04,
+      71.58,
+      51.23
+    ],
+    "seed": 42,
+    "sample_stride_pixels": 5,
+    "block_size_m": 2000,
+    "buffer_m": 300,
+    "test_fraction_blocks": 0.2,
+    "validation_fraction_remaining_blocks": 0.25,
+    "max_st_uncertainty_k": 3.0,
+    "rf_n_estimators": 160,
+    "rf_max_depth": 16,
+    "rf_min_samples_leaf": 5
+  },
+  "source_item_id": "LC08_L2SP_155024_20230711_02_T1",
+  "crop_sha256": "af502f35f95a526e18b915844ff7904a55ac7e6c4dc48731a13f6b1d1b5a42f9",
+  "samples_sha256": "6dd6e959d526c566c73a8bfcee7a3333817fa54eba3a17e1bc679933b26d445d",
+  "selected_model": "RandomForest",
+  "test_metrics": [
+    {
+      "model": "RandomForest",
+      "role": "selected_on_validation",
+      "RMSE_C": 2.431974954476492,
+      "MAE_C": 1.9006838834381434,
+      "R2": 0.6646543462390164
+    },
+    {
+      "model": "MeanBaseline",
+      "role": "reference",
+      "RMSE_C": 4.658552381430024,
+      "MAE_C": 3.7378957271575928,
+      "R2": -0.2304854393005371
+    }
+  ],
+  "qa": {
+    "raster_pixels": 492906,
+    "pixels_inside_bbox": 460261,
+    "inside_and_clear": 455940,
+    "inside_clear_unsaturated": 455892,
+    "usable_optical_pixels": 364404,
+    "usable_labelled_pixels": 302551,
+    "usable_labelled_fraction_in_bbox": 0.6573465924768772,
+    "QA_PIXEL_excluded_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "QA_RADSAT_policy": "Keep zero only",
+    "aerosol_policy": "Exclude fill bit and high aerosol; climatology/low/medium retained.",
+    "water_policy": "Water retained; the river/lakes are part of the pilot landscape.",
+    "ST_QA_max_k": 3.0,
+    "label_filter": "Product validity and uncertainty only; no hot/cold target trimming."
+  },
+  "split_audit": {
+    "sample_counts": {
+      "train": 6701,
+      "test": 2381,
+      "validation": 2016,
+      "buffer": 983
+    },
+    "block_counts": {
+      "train": 73,
+      "validation": 25,
+      "test": 26
+    },
+    "min_cross_split_distance_m": {
+      "train_to_validation_m": 300.0,
+      "train_to_test_m": 300.0,
+      "validation_to_test_m": 300.0
+    },
+    "block_overlap": false,
+    "duplicate_locations": false,
+    "sample_spacing_m": 150,
+    "block_size_m": 2000,
+    "buffer_m": 300,
+    "seed": 42,
+    "scope": "One fixed block holdout within one scene, not cross-validation or temporal validation."
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "rasterio": "1.5.2",
+    "pyproj": "3.8.0",
+    "matplotlib": "3.10.8",
+    "requests": "2.34.2",
+    "planetary-computer": "1.0.0",
+    "joblib": "1.5.3"
+  },
+  "python": "3.12.14",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "elapsed_seconds": 7.827378459999636,
+  "interpretation": "Spatial prediction/reconstruction of satellite-derived LST within one acquisition; not future forecasting, air temperature, or independent ground validation."
+}

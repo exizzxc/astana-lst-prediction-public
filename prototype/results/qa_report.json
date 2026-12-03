@@ -1,0 +1,22 @@
+{
+  "raster_pixels": 492906,
+  "pixels_inside_bbox": 460261,
+  "inside_and_clear": 455940,
+  "inside_clear_unsaturated": 455892,
+  "usable_optical_pixels": 364404,
+  "usable_labelled_pixels": 302551,
+  "usable_labelled_fraction_in_bbox": 0.6573465924768772,
+  "QA_PIXEL_excluded_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "QA_RADSAT_policy": "Keep zero only",
+  "aerosol_policy": "Exclude fill bit and high aerosol; climatology/low/medium retained.",
+  "water_policy": "Water retained; the river/lakes are part of the pilot landscape.",
+  "ST_QA_max_k": 3.0,
+  "label_filter": "Product validity and uncertainty only; no hot/cold target trimming."
+}

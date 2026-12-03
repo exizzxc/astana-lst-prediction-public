@@ -1,0 +1,8 @@
+{
+  "Planetary Computer STAC": "https://planetarycomputer.microsoft.com/docs/quickstarts/reading-stac/",
+  "USGS scale factors": "https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products",
+  "USGS QA": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+  "USGS product caveats": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature",
+  "Spatial grouped split": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+  "Windowed raster reading": "https://rasterio.readthedocs.io/en/stable/topics/windowed-rw.html"
+}

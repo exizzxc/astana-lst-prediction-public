@@ -1,0 +1,134 @@
+{
+  "item_id": "LC08_L2SP_155024_20230711_02_T1",
+  "collection": "landsat-c2-l2",
+  "stac_item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_155024_20230711_02_T1",
+  "acquisition_utc": "2023-07-11T06:07:48.005759Z",
+  "platform": "landsat-8",
+  "scene_cloud_cover_percent": 0.25,
+  "bbox_wgs84": [
+    71.3,
+    51.04,
+    71.58,
+    51.23
+  ],
+  "bands": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22",
+    "lwir11",
+    "qa_pixel",
+    "qa_radsat",
+    "qa_aerosol",
+    "qa"
+  ],
+  "crs": "EPSG:32642",
+  "transform": [
+    30.0,
+    0.0,
+    660555.0,
+    0.0,
+    -30.0,
+    5678595.0
+  ],
+  "width": 678,
+  "height": 727,
+  "grid_spacing_m": 30,
+  "thermal_native_resolution_m": 100,
+  "crop_sha256": "af502f35f95a526e18b915844ff7904a55ac7e6c4dc48731a13f6b1d1b5a42f9",
+  "retrieved_utc": "2026-10-22T15:37:02.394119+00:00",
+  "assets_unsigned": {
+    "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B2.TIF",
+    "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B3.TIF",
+    "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B4.TIF",
+    "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B5.TIF",
+    "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B6.TIF",
+    "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_B7.TIF",
+    "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_ST_B10.TIF",
+    "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_QA_PIXEL.TIF",
+    "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_QA_RADSAT.TIF",
+    "qa_aerosol": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_SR_QA_AEROSOL.TIF",
+    "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2023/155/024/LC08_L2SP_155024_20230711_20230718_02_T1/LC08_L2SP_155024_20230711_20230718_02_T1_ST_QA.TIF"
+  },
+  "scaling": {
+    "blue": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "green": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "red": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "nir08": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "swir16": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "swir22": {
+      "scale": 2.75e-05,
+      "nodata": 0,
+      "offset": -0.2,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "lwir11": {
+      "unit": "kelvin",
+      "scale": 0.00341802,
+      "nodata": 0,
+      "offset": 149,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "qa_pixel": {
+      "unit": "bit index",
+      "nodata": 1,
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "qa_radsat": {
+      "unit": "bit index",
+      "data_type": "uint16",
+      "spatial_resolution": 30
+    },
+    "qa_aerosol": {
+      "unit": "bit index",
+      "nodata": 1,
+      "data_type": "uint8",
+      "spatial_resolution": 30
+    },
+    "qa": {
+      "unit": "kelvin",
+      "scale": 0.01,
+      "nodata": -9999,
+      "data_type": "int16",
+      "spatial_resolution": 30
+    }
+  },
+  "selection": "Lowest whole-scene eo:cloud_cover among Landsat 8/9 L2SP candidates whose STAC footprint contains the four AOI corners; then item ID. Selection made before modelling.",
+  "search_period": "2023-06-15T00:00:00Z/2023-08-15T23:59:59Z",
+  "scope": "Rectangular pilot AOI covering central Astana and surroundings, not the administrative city boundary."
+}

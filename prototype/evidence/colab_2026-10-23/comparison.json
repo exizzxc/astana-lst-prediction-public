@@ -1,0 +1,63 @@
+{
+  "verified_at_local_date": "2026-10-23",
+  "checks": {
+    "config": true,
+    "source_item_id": true,
+    "crop_sha256": true,
+    "samples_sha256": true,
+    "selected_model": true,
+    "qa": true,
+    "split_audit": true
+  },
+  "csv_matches_colab_manifest": true,
+  "metric_comparison": [
+    {
+      "model": "RandomForest",
+      "metric": "RMSE_C",
+      "initial": 2.431974954476492,
+      "colab": 2.4320378699479472,
+      "absolute_difference": 6.291547145531595e-05
+    },
+    {
+      "model": "RandomForest",
+      "metric": "MAE_C",
+      "initial": 1.9006838834381434,
+      "colab": 1.9007620229986426,
+      "absolute_difference": 7.81395604991797e-05
+    },
+    {
+      "model": "RandomForest",
+      "metric": "R2",
+      "initial": 0.6646543462390164,
+      "colab": 0.6646369951534081,
+      "absolute_difference": 1.7351085608297012e-05
+    },
+    {
+      "model": "MeanBaseline",
+      "metric": "RMSE_C",
+      "initial": 4.658552381430024,
+      "colab": 4.658552381430024,
+      "absolute_difference": 0.0
+    },
+    {
+      "model": "MeanBaseline",
+      "metric": "MAE_C",
+      "initial": 3.7378957271575928,
+      "colab": 3.7378957271575928,
+      "absolute_difference": 0.0
+    },
+    {
+      "model": "MeanBaseline",
+      "metric": "R2",
+      "initial": -0.2304854393005371,
+      "colab": -0.2304854393005371,
+      "absolute_difference": 0.0
+    }
+  ],
+  "largest_absolute_difference": 7.81395604991797e-05,
+  "comparison_scope": "Two submitted Colab output files checked against first run; full Colab prediction arrays/model not supplied, so no independent recalculation of Colab metrics.",
+  "first_python": "3.12.14",
+  "colab_python": "3.13.16",
+  "first_sklearn": "1.8.0",
+  "colab_sklearn": "1.6.1"
+}
